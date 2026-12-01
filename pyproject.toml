@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skynet-paper-trading"
+version = "7.0.0+portfolio.1"
+description = "Offline paper execution and point-in-time research portfolio excerpt"
+requires-python = ">=3.11"
+authors = [{name = "Skynet Next"}]
+dependencies = []
+
+[project.scripts]
+skynet-paper-demo = "skynet_next.demo:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["skynet_next*"]
